@@ -1,14 +1,18 @@
-# National Weather Service CLI
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/US-NationalWeatherService-Logo.svg/3840px-US-NationalWeatherService-Logo.svg.png" alt="National Weather Service" width="400">
+</p>
 
-Command-line tool for getting current weather conditions and detailed forecasts for any US location using the official National Weather Service API.
+# 🌤️ National Weather Service CLI
 
-## Installation
+Command-line tool for getting current weather conditions and detailed forecasts for any US location using the official National Weather Service API. 🇺🇸
 
-No dependencies required - uses only Node.js built-in modules (`https`).
+## 📦 Installation
 
 ```bash
-node index.js "location" [limit]
+npx skills add DeGrandis/weather_cli
 ```
+
+No dependencies required - uses only Node.js built-in modules (`https`).
 
 ## Usage
 
@@ -46,27 +50,27 @@ Returns:
 ## Examples
 
 ```bash
-# Basic weather check
+# Basic weather check 🌡️
 node index.js "Malvern, PA"
 
-# Get week forecast
+# Get week forecast 📅
 node index.js "Boston, MA" "week"
 
-# Check specific location
+# Check specific location 📍
 node index.js "40.0374,-75.5131"
 
-# Get next 3 periods
+# Get next 3 periods ⏰
 node index.js "Denver, CO" "3"
 ```
 
 ## Features
 
-- **Accurate Data**: Official NWS weather information
-- **Current Conditions**: Real-time weather updates
-- **Detailed Forecasts**: Multi-day predictions
-- **Any US Location**: City, address, or coordinates
-- **Flexible Periods**: Customize forecast length
-- **No API Key**: Free public NWS API
+- ✅ **Accurate Data**: Official NWS weather information
+- 🌡️ **Current Conditions**: Real-time weather updates
+- 📊 **Detailed Forecasts**: Multi-day predictions
+- 🗺️ **Any US Location**: City, address, or coordinates
+- 🎛️ **Flexible Periods**: Customize forecast length
+- 🔓 **No API Key**: Free public NWS API
 
 ## Forecast Periods
 
@@ -105,12 +109,12 @@ Supported location formats:
 
 ## Use Cases
 
-- Daily weather checking
-- Trip planning
-- Event scheduling
-- Outdoor activity planning
-- Weather trend monitoring
-- Current conditions lookup
+- 📅 Daily weather checking
+- 🚗 Trip planning
+- 🎉 Event scheduling
+- 🏃 Outdoor activity planning
+- 📈 Weather trend monitoring
+- 🌡️ Current conditions lookup
 
 ## Error Handling
 
@@ -120,4 +124,24 @@ Supported location formats:
 
 ## License
 
-MIT
+MIT License
+
+Copyright (c) 2026 DeGrandis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
